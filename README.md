@@ -1,24 +1,12 @@
-# The Uncommitted File Resigned Mid-Demo
+# It Works on My Machine — One-Line Excuse
 
-![build](https://img.shields.io/badge/build-passing-brightgreen)
-![license](https://img.shields.io/badge/license-MIT-blue)
-![make.fun entry](https://img.shields.io/badge/make.fun-entry-orange)
+![GitHub stars](https://img.shields.io/github/stars/Donnyp21/entry-u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016)
+![GitHub last commit](https://img.shields.io/github/last-commit/Donnyp21/entry-u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016)
+![GitHub repo size](https://img.shields.io/github/repo-size/Donnyp21/entry-u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016)
 
-A one-line excuse entry for the make.fun bounty
-["It Works on My Machine"](https://make.fun/c/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016):
-the demo died because the laptop had been quietly running one uncommitted
-file from March — and it chose 9:04 a.m., mid-demo, with the boss watching,
-to resign.
+Entry for the make.fun bounty: https://make.fun/c/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016
 
-## Run
+The funniest one-line excuse for "it works on my machine" (max 160 chars),
+judged pairwise on wit and specificity. Run `python3 main.py` to print the line:
 
-```sh
-python3 main.py
-```
-
-Prints the excuse line exactly as submitted. No dependencies, Python 3
-standard library only (in fact, no imports at all).
-
-## License
-
-MIT
+> It works on my machine — specifically at 2:47 a.m., with the fan screaming, three env vars I invented, and no witnesses.

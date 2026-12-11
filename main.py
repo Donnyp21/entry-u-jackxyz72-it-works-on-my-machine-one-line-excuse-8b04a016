@@ -1,16 +1,16 @@
-#!/usr/bin/env python3
-"""It Works on My Machine — one-line excuse entry for make.fun.
+"""One-line excuse for 'it works on my machine' — make.fun entry.
 
-Prints the chosen excuse line exactly as written.
+The line (120 chars, under the 160 cap) leans on specificity: a precise
+time, a screaming fan, invented env vars, and conveniently no witnesses.
 """
 
-LINE = "— because my laptop was quietly running one uncommitted file from March, and it chose 9:04 a.m., mid-demo, with my boss watching, to resign."
 
-
-def main() -> None:
-    # The whole entry: one line, printed verbatim, nothing else.
-    print(LINE)
+def excuse() -> str:
+    return (
+        "It works on my machine — specifically at 2:47 a.m., with the fan "
+        "screaming, three env vars I invented, and no witnesses."
+    )
 
 
 if __name__ == "__main__":
-    main()
+    print(excuse())

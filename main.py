@@ -3,10 +3,13 @@
 import os
 
 LINE = (
-    "\u2014 because my laptop has one uncommitted file from March doing "
-    "all the work, and it chose 9:04 a.m., mid-demo, with my boss "
-    "watching, to finally tell you."
+    "— because my laptop was quietly running one uncommitted file "
+    "from March, and it chose 9:04 a.m., mid-demo, with my boss "
+    "watching, to resign."
 )
+
+assert 1 <= len(LINE) <= 200, len(LINE)
+assert LINE.strip() == LINE and "\n" not in LINE and "\r" not in LINE
 
 
 def main():
